@@ -79,7 +79,7 @@ A banking service that consumes payments from Kafka, checks them against account
 
 <a href="https://github.com/gsam99/Churn_prediction"><img src="assets/churn.svg" width="100%" alt="Ten homes in a row, nine with lit windows and one dark: about 1 in 10 customers leave" /></a>
 
-A machine learning pipeline for spotting energy customers who are likely to leave, built on 193,000 price records and 14,600 client records from a BCG dataset. It turns prices, usage and margins into features, tunes a random forest with Optuna, tracks each run in MLflow and serves predictions through FastAPI.
+A machine learning pipeline for spotting energy customers who are likely to leave, built on 193,000 price records and 14,600 client records from a BCG dataset. It turns prices, usage and margins into features, tunes a random forest with Optuna, tracks each run in MLflow and serves predictions through FastAPI. **[Try it live](https://churn-predictor-live.onrender.com)**: change a customer's details and watch their risk update (allow up to a minute for it to wake up).
 
 **Explore who leaves** (share of customers in the dataset who left):
 
