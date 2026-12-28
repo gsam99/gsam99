@@ -1,6 +1,8 @@
-<img src="assets/hero.svg" width="100%" alt="Samhita Gadamsetty, backend engineer, AI systems" />
+<a href="https://gsam99.github.io"><img src="assets/hero.svg" width="100%" alt="Samhita Gadamsetty, backend engineer, AI systems" /></a>
 
 I build backend systems and put language models inside them: APIs, event pipelines, and the caching and guardrails that make AI features practical to run. I'm a Graduate Research Assistant at RIT, where I'm completing an MS in Computer Science (December 2026). Before that I spent three years as a software engineer at Accenture.
+
+**[Visit my portfolio](https://gsam99.github.io)** to try a working demo of each project below.
 
 **I'm open to new roles.** Reach me on [LinkedIn](https://linkedin.com/in/samhitagadamsetty) or by [email](mailto:samhitagadamsetty@gmail.com).
 
